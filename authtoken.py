@@ -1,0 +1,1 @@
+auth_token = "Bearer hf_tvaWyQPugRpSRMndgmgzksxgWu"
